@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TravelGuide</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">TravelGuide</div>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="#home">Home</a></li>
+<li><a href="#destinations">Destinations</a></li>
+<li><a href="#packages">Packages</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<div class="hamburger" onclick="toggleMenu()">
+☰
+</div>
+
+</nav>
+
+</header>
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Explore The World</h1>
+
+        <p>
+            Discover beautiful places and create unforgettable memories.
+        </p>
+
+        <a href="#packages" class="btn">
+            Book Now
+        </a>
+
+    </div>
+
+</section>
+
+<section class="destinations" id="destinations">
+
+<h2>Popular Destinations</h2>
+
+<div class="destination-grid">
+
+<div class="card">
+<img src="images_/beach.avif" alt="Beach">
+<h3>Maldives</h3>
+<p>Crystal clear waters and luxury resorts.</p>
+</div>
+
+<div class="card">
+<img src="images_/mountain.avif" alt="Mountain">
+<h3>Switzerland</h3>
+<p>Snowy mountains and scenic beauty.</p>
+</div>
+
+<div class="card">
+<img src="images_/city.avif" alt="City">
+<h3>Dubai</h3>
+<p>Modern architecture and desert adventures.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="packages" id="packages">
+
+    <h2>Choose Your Adventure</h2>
+
+    <div class="package-container">
+
+        <div class="package">
+
+            <span class="plan-tag">STARTER</span>
+
+            <h3>₹25,000</h3>
+
+            <ul>
+                <li>✓ 3 Days / 2 Nights</li>
+                <li>✓ Hotel Included</li>
+                <li>✓ Airport Pickup</li>
+                <li>✓ Breakfast Included</li>
+            </ul>
+
+            <button>Choose Plan</button>
+
+        </div>
+
+        <div class="package featured">
+
+            <span class="plan-tag">POPULAR</span>
+
+            <h3>₹55,000</h3>
+
+            <ul>
+                <li>✓ 7 Days / 6 Nights</li>
+                <li>✓ Luxury Hotel</li>
+                <li>✓ Guided Tours</li>
+                <li>✓ All Meals Included</li>
+            </ul>
+
+            <button>Choose Plan</button>
+
+        </div>
+
+        <div class="package">
+
+            <span class="plan-tag">LUXURY</span>
+
+            <h3>₹95,000</h3>
+
+            <ul>
+                <li>✓ 10 Days / 9 Nights</li>
+                <li>✓ 5-Star Resort</li>
+                <li>✓ VIP Transport</li>
+                <li>✓ Personal Guide</li>
+            </ul>
+
+            <button>Choose Plan</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2>Let's Plan Your Next Adventure</h2>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h3>Get In Touch</h3>
+
+            <p>
+                Have questions about destinations,
+                packages, or custom tours?
+                We'd love to help.
+            </p>
+
+            <div class="info-item">
+                📍 New Delhi, India
+            </div>
+
+            <div class="info-item">
+                📞 +91 98765 43210
+            </div>
+
+            <div class="info-item">
+                ✉ travelguide@email.com
+            </div>
+
+        </div>
+
+        <form>
+
+            <input
+                type="text"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                placeholder="Your Email"
+                required
+            >
+
+            <textarea
+                rows="5"
+                placeholder="Tell us about your dream trip..."
+            ></textarea>
+
+            <button type="submit">
+                Send Inquiry
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 TravelGuide. All Rights Reserved.
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
